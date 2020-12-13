@@ -13,4 +13,6 @@
  - https://www.educba.com/spring-boot-annotations/?source=leftnav
  - ★　https://www.postgresql.org/docs/online-resources/　★
  - https://www.tutorialandexample.com/spring-boot-architecture/
+ - https://www.youtube.com/watch?v=XHD3cJWiicA&t=436s
+ - https://www.youtube.com/results?search_query=SpringBoot+and+PostgreSQL
 
